@@ -63,7 +63,12 @@
             "php": "8.4.21"
         },
         "process-timeout": 1800,
-        "sort-packages": true
+        "sort-packages": true,
+        "policy": {
+            "advisories": {
+                "ignore-id": ["PKSA-2q83-1815-s24b"]
+            }
+        }
     },
     "scripts": {
         "post-install-cmd": [

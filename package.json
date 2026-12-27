@@ -5,22 +5,22 @@
   "license": "MIT",
   "dependencies": {
     "@jp3cki/fetus.css": "^5.3.12",
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
     "inputmask": "^5.0.10",
-    "jquery": "^3.7.1",
+    "jquery": "^3.8.0",
     "punycode": "^2.3.1",
     "yii2-pjax": "^2.0.8"
   },
   "devDependencies": {
-    "autoprefixer": "^10.5.4",
-    "cssnano": "^9.0.2",
-    "postcss": "^8.5.28",
+    "autoprefixer": "^10.7.1",
+    "cssnano": "^9.9.0",
+    "postcss": "^8.5.35",
     "postcss-cli": "^11.0.1",
-    "sass": "^1.103.1",
+    "sass": "^1.109.0",
     "semistandard": "^17.0.0",
-    "stylelint": "^17.14.1",
+    "stylelint": "^17.16.0",
     "stylelint-config-sass-guidelines": "^13.0.0",
-    "terser": "^5.51.2",
-    "updates": "^18.1.0"
+    "terser": "^5.51.4",
+    "updates": "^20.1.0"
   }
 }
