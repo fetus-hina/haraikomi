@@ -7,7 +7,7 @@
   <arg value="p" />
   <arg value="s" />
 
-  <runtime-set name="testVersion" value="8.0" />
+  <runtime-set name="testVersion" value="8.4-" />
 
   <rule ref="JP3CKI">
     <exclude name="SlevomatCodingStandard.TypeHints.ParameterTypeHint.MissingTraversableTypeHintSpecification"/>
