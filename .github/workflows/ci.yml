@@ -15,8 +15,11 @@ jobs:
             experimental: false
           -
             version: '8.5'
+            experimental: false
+          -
+            version: '8.6'
             experimental: true
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       -
         uses: actions/checkout@v7
@@ -36,7 +39,7 @@ jobs:
             | xargs php -l
   makeComposerCache:
     name: 'Make composer cache'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       -
         uses: actions/checkout@v7
@@ -59,7 +62,7 @@ jobs:
         run: 'composer install --prefer-dist'
   phpcs:
     name: 'PHP Coding Style (PHPCS)'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs:
       - phpSyntaxCheck
       - makeComposerCache
@@ -89,7 +92,7 @@ jobs:
           make check-style-phpcs
   phpstan:
     name: 'PHP Coding Style (PHPStan)'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs:
       - phpSyntaxCheck
       - makeComposerCache
@@ -127,8 +130,11 @@ jobs:
             experimental: false
           -
             version: '8.5'
+            experimental: false
+          -
+            version: '8.6'
             experimental: true
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs:
       - phpSyntaxCheck
       - makeComposerCache
@@ -161,7 +167,7 @@ jobs:
         run: 'make test'
   jsStyleCheck:
     name: 'JS Coding Style'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       -
         uses: actions/checkout@v7
@@ -173,7 +179,7 @@ jobs:
         run: 'make check-style-js'
   cssStyleCheck:
     name: 'CSS Coding Style'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       -
         uses: actions/checkout@v7
